@@ -21,7 +21,7 @@ Domaine cible : bamaseed.com.
 | Authentification | Commune (à implémenter) | Même identité utilisateur web + Android |
 | Stockage médias | À définir (compatible web/mobile) | Vignettes, photographies, documents |
 
-## 3. Interfaces existantes (fondation)
+## 3. Interfaces existantes (fondation 0.1.1)
 
 ### Public
 - `/` — Accueil + catalogue des 21 références historiques
@@ -34,19 +34,24 @@ Domaine cible : bamaseed.com.
 ### Administration
 - `/admin` — Back-office (structure, accès restreint à prévoir)
 
-### API (v1 — squelette)
-- `GET /api/v1/varieties` — Référentiel public des 21 variétés
+### API (v1 — squelettes)
 - `GET /api/v1/health` — Santé de l’API
+- `GET /api/v1/varieties` — Référentiel public des 21 variétés
+- `POST /api/v1/auth/login` — Authentification commune (placeholder)
+- `GET|POST /api/v1/lots` — Traçabilité des lots
+- `GET /api/v1/journals` — Journaux agronomiques
+- `GET /api/v1/documents` — Documents et photographies
 
 ## 4. Modèles de données (compatibilité BAMA GROW Light ↔ Android)
 
-Les modèles suivants sont conçus pour être partagés :
+Les modèles suivants sont définis dans `src/lib/models.ts` et conçus pour être partagés :
 
 - **User** : identité unique, rôles, préférences
 - **Variety** : référentiel génétique historique (21 entrées)
 - **Lot** : traçabilité (lot, date, statut)
 - **Document** : photographies, fichiers associés
-- **Journal** : journaux agronomiques génériques (entrées datées, observations)
+- **JournalEntry** : journaux agronomiques génériques (entrées datées, observations)
+- **AuthSession** : session web / token APK
 
 Aucun champ inventé. Les caractéristiques génétiques manquantes restent vides jusqu’à récupération des archives.
 
@@ -72,7 +77,7 @@ La compatibilité est préparée côté API et modèles de données. L’APK exi
 ## 8. Prochaines étapes
 
 1. Connexion PostgreSQL
-2. Authentification commune (session web + token APK)
-3. Implémentation des endpoints lots / documents / journaux
+2. Authentification commune (session web + token APK) — endpoints prêts
+3. Implémentation complète des endpoints lots / documents / journaux
 4. Internationalisation (FR, EN, ES, DE, IT)
 5. Validation fondateur avant tout déploiement

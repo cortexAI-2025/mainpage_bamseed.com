@@ -15,13 +15,14 @@ Ingénierie logicielle : AIWORKPAY
 
 Documentation détaillée : `docs/ARCHITECTURE.md`
 
-## État actuel (fondation 0.1.0)
+## État actuel (fondation 0.1.1)
 
 - Catalogue des 21 références historiques avec vignettes originales
 - Pages fiches variétales
 - Espace utilisateur (structure)
 - Module BAMA GROW Light (structure)
-- API v1 (squelette : health + varieties)
+- API v1 : health, varieties, auth/login, lots, journals, documents
+- Modèles de données partagés (`src/lib/models.ts`)
 - Back-office administrateur (structure)
 - Fonctionnalités commerciales désactivées (conformité réglementaire)
 
