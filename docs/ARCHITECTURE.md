@@ -74,10 +74,31 @@ Architecture modulaire prévue pour intégration ultérieure :
 **Aucun dépôt GitHub existant identifié** sous le compte `cortexAI-2025` ou publiquement pour l’application Android BAMA GROW.  
 La compatibilité est préparée côté API et modèles de données. L’APK existant (hors dépôt) devra être connecté à l’API centralisée sans modification de son code source si possible.
 
-## 8. Prochaines étapes
+## 9. Socle opérationnel (0.2.0)
 
-1. Connexion PostgreSQL
-2. Authentification commune (session web + token APK) — endpoints prêts
-3. Implémentation complète des endpoints lots / documents / journaux
-4. Internationalisation (FR, EN, ES, DE, IT)
-5. Validation fondateur avant tout déploiement
+### Base de données
+- Migrations versionnées : `migrations/001_initial_schema.sql`, `002_seed_varieties.sql`, `003_aiworkpay_modules.sql`
+- Client PostgreSQL : `src/lib/db.ts`
+- Données initiales : 21 références historiques
+
+### Authentification commune
+- `src/lib/auth.ts` : sessions révocables, tokens hashés, mots de passe scrypt
+- Endpoints :
+  - `POST /api/v1/auth/login`
+  - `POST /api/v1/auth/logout`
+  - `GET /api/v1/auth/me`
+- Compatible web (cookie ou Bearer) et Android (Bearer token)
+
+### Modules AIWORKPAY
+- Table `module_integrations` (RevenueOS, REDLAC, ACDA, APK/AAB Factory)
+- Désactivés par défaut
+
+### Tests
+- Unitaires : `tests/varieties.test.ts`
+- Documentation : `docs/TESTS.md`
+
+## 10. Anomalies résiduelles
+
+- **Dépôt BAMA GROW** : non identifié après recherches multiples. Compatibilité API préparée côté serveur. Blocage documenté.
+- **Build local** : environnement d’exécution limité. Validation requise après `npm install` complet.
+- **PostgreSQL** : schéma et client prêts. Connexion effective nécessite `DATABASE_URL` configurée.
