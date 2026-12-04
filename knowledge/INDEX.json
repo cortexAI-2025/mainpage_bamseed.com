@@ -1,0 +1,32 @@
+{
+  "version": "1.0",
+  "date": "2026-12-04",
+  "entity": "BAMA SEED",
+  "signature": "Made in Morocco — Since 2017",
+  "documents": [
+    {
+      "id": "FICHE-01",
+      "title": "Origine et fondation (2017)",
+      "path_md": "knowledge/history/fiche-01-origine-fondation.md",
+      "path_pdf": "knowledge/pdf/fiche-01-origine-fondation.pdf",
+      "themes": ["history", "founding"],
+      "status": "V1.0"
+    },
+    {
+      "id": "FICHE-09",
+      "title": "Archives numériques et catalogue historique",
+      "path_md": "knowledge/genetics/fiche-09-archives-catalogue.md",
+      "themes": ["genetics", "archives"],
+      "status": "V1.0"
+    },
+    {
+      "id": "FICHE-11",
+      "title": "Patrimoine génétique marocain",
+      "path_md": "knowledge/genetics/fiche-11-patrimoine-genetique.md",
+      "themes": ["genetics", "kif-ketama"],
+      "status": "V1.0"
+    }
+  ],
+  "rag_ready": true,
+  "note": "Architecture compatible RAG avec identifiants uniques et traçabilité"
+}
