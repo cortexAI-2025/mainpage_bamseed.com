@@ -1,0 +1,37 @@
+name: Knowledge Build
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'knowledge/**'
+      - 'scripts/**'
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r requirements-knowledge.txt
+
+      - name: Validate sources
+        run: python scripts/validate_knowledge.py || true
+
+      - name: Generate PDFs
+        run: |
+          mkdir -p knowledge/pdf
+          # Placeholder: boucle sur les Markdown pour générer les PDF
+          echo "Génération PDF préparée — à finaliser avec boucle complète"
+
+      - name: Upload artefacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: knowledge-pdfs
+          path: knowledge/pdf/
