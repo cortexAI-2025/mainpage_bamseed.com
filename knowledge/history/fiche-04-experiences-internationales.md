@@ -1,34 +1,33 @@
 # FICHE 04 — Expériences internationales
 
 **Identifiant :** FICHE-04  
-**Version :** V1.0  
+**Version :** V1.1  
 **Date :** 4 décembre 2026  
 **Thème :** history / international  
 **Signature :** BAMA SEED — Made in Morocco — Since 2017
 
 ## Expériences californiennes
 
-Selon le témoignage du fondateur : expériences menées en Californie en 2017, 2018 et 2019.
+Trois campagnes de récolte en Californie en 2017, 2018 et 2019.
 
 **Statut :** Témoignage du fondateur
 
-Éléments associés (périodes de récolte, transferts de connaissances techniques vers le Maroc) :
+## Autres éléments
 
-**Statut :** Témoignage du fondateur / Information à vérifier
-
-## Transferts de connaissances
-
-Les connaissances techniques acquises ont été transférées vers les activités marocaines à Ketama et Issaguen.
+- Expériences agricoles à Ketama et Issaguen.
+- Période précédant la légalisation marocaine.
+- Période du Covid.
+- Travaux historiques Fresh Frozen, Dry Frozen et Dry Ice Washed Hash.
+- Programmes historiques de semences féminisées, tétraploïdes et triploïdes.
+- Collaborations avec les coopératives marocaines.
 
 **Statut :** Témoignage du fondateur
+
+**Note :** Ces éléments ne sont pas transformés en revendications de primauté scientifique sans preuves indépendantes.
 
 ## Éléments à confirmer
 
-- Dates précises et contenus des séjours californiens.
-- Nature exacte des transferts techniques.
-- Documentation éventuelle (photos, notes, contrats).
-
-**Note :** Les témoignages du fondateur sont conservés comme tels, sans transformation en faits scientifiquement démontrés.
+Détails précis des périodes, contenus techniques et documentation éventuelle.
 
 ---
 BAMA SEED — Made in Morocco — Since 2017
