@@ -1,0 +1,41 @@
+{
+  "manifest_version": "1.0",
+  "date": "2026-12-04",
+  "entity": "BAMA SEED",
+  "signature": "Made in Morocco — Since 2017",
+  "rag_compatible": true,
+  "documents": [
+    {
+      "id": "FICHE-01",
+      "title": "Origine et fondation (2017)",
+      "type": "institutional",
+      "path_md": "knowledge/history/fiche-01-origine-fondation.md",
+      "keywords": ["fondation", "2017", "Ketama", "BAMA SEEDS"],
+      "verification_level": "partial",
+      "sources": ["SeedFinder", "témoignage fondateur"]
+    },
+    {
+      "id": "ARCHIVE-28",
+      "title": "Kif Ketama Regulars",
+      "type": "historical_catalog",
+      "path_md": "knowledge/genetics/historical-catalog/kif-ketama-regulars.md",
+      "vignette": "public/vignettes/Kif-Ketama-Regulars.jpg",
+      "product_id": 28,
+      "keywords": ["Kif Ketama", "landrace", "regulars", "Ketama"],
+      "verification_level": "partial",
+      "sources": ["SeedFinder", "collection.json"]
+    },
+    {
+      "id": "ARCHIVE-75",
+      "title": "Qandisha Fem",
+      "type": "historical_catalog",
+      "path_md": "knowledge/genetics/historical-catalog/qandisha-fem.md",
+      "vignette": "public/vignettes/Qandisha-Fem.jpg",
+      "product_id": 75,
+      "keywords": ["Qandisha", "feminized"],
+      "verification_level": "partial",
+      "sources": ["SeedFinder", "collection.json"]
+    }
+  ],
+  "note": "Manifeste évolutif. Les fiches PDF sont générées à partir des Markdown. Anciens statuts de stock = métadonnées historiques uniquement."
+}
